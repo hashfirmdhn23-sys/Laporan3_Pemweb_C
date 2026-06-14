@@ -1,0 +1,94 @@
+/*Hashfi Hawali Ramadhan - 202432071*/
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Nilai Semester</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kalkulator.css">
+    <script src="kalkulator.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="nav-brand">KALKULATOR NILAI SEMESTER</span>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Tentang Saya</a>
+                <a href="kalkulator.html" class="nav-link active">Kalkulator Nilai</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <div id="welcome-banner" class="alert-banner hidden">
+            ✓ Halaman siap. Masukkan nilai untuk memulai perhitungan.
+        </div>
+
+        <div id="error-box" class="error-banner hidden"></div>
+
+        <section class="card calc-card">
+            <div class="calc-header">
+                <h2>Kalkulator Nilai Akhir</h2>
+                <p>Masukkan nilai tiap komponen untuk menghitung nilai akhir dan grade.</p>
+            </div>
+            
+            <div class="weight-grid">
+                <div class="weight-item">
+                    <span class="weight-label">TUGAS</span>
+                    <span class="weight-value">30%</span>
+                </div>
+                <div class="weight-item">
+                    <span class="weight-label">UTS</span>
+                    <span class="weight-value">30%</span>
+                </div>
+                <div class="weight-item">
+                    <span class="weight-label">UAS</span>
+                    <span class="weight-value">40%</span>
+                </div>
+            </div>
+
+            <div class="calc-body">
+                <div class="form-group">
+                    <label for="input-tugas">Nilai Tugas</label>
+                    <input type="number" id="input-tugas" placeholder="Contoh: 85" min="0" max="100">
+                </div>
+                
+                <div class="form-group">
+                    <label for="input-uts">Nilai UTS</label>
+                    <input type="number" id="input-uts" placeholder="Contoh: 78" min="0" max="100">
+                </div>
+                
+                <div class="form-group">
+                    <label for="input-uas">Nilai UAS</label>
+                    <input type="number" id="input-uas" placeholder="Contoh: 80" min="0" max="100">
+                </div>
+
+                <button id="btn-hitung" class="btn-submit">Hitung</button>
+            </div>
+        </section>
+
+        <section id="result-box" class="card result-card hidden">
+            <h3>Hasil Perhitungan</h3>
+            <div class="result-layout">
+                <div class="result-score">
+                    <span class="score-num" id="display-score">0.0</span>
+                    <span class="score-label">Nilai Akhir</span>
+                </div>
+                <div class="result-grade" id="display-grade-container">
+                    <span class="grade-letter" id="display-grade">-</span>
+                    <span class="score-label">Grade</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

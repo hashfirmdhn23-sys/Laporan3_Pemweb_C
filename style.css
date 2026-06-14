@@ -1,0 +1,124 @@
+/* Hashfi Hawali Ramadhan - 202432071 */
+
+/* CSS Custom Properties / Design Tokens */
+:root {
+    --primary-teal: #009688;
+    --primary-teal-hover: #00796b;
+    --dark-blue: #1c315e;
+    --bg-light: #f4f7f6;
+    --card-white: #ffffff;
+    --text-main: #333333;
+    --text-muted: #757575;
+    --text-white: #ffffff;
+    --error-bg: #ffebee;
+    --error-text: #c62828;
+    --success-bg: #e8f5e9;
+    --success-text: #2e7d32;
+    --border-radius: 12px;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding-bottom: 40px;
+}
+
+/* Sticky Navigation Bar */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: var(--primary-teal);
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.nav-brand {
+    color: var(--text-white);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    transition: var(--transition-smooth);
+}
+
+.nav-link:hover {
+    color: var(--text-white);
+}
+
+.nav-link.active {
+    color: var(--text-white);
+    border-bottom: 2px solid var(--text-white);
+}
+
+/* Layout Container */
+.container {
+    max-width: 720px;
+    margin: 40px auto 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Reusable Card Element */
+.card {
+    background-color: var(--card-white);
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    padding: 28px;
+    overflow: hidden;
+}
+
+/* Utility Helper Classes */
+.hidden {
+    display: none !important;
+}
+
+/* Media Query untuk Perangkat Mobile (Layars ≤ 500px) */
+@media (max-width: 500px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+    
+    .container {
+        margin: 20px auto 0 auto;
+        gap: 16px;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+}
